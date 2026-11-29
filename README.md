@@ -8,7 +8,7 @@
 
 [![Browser](https://img.shields.io/badge/Murky--Browser-Open%20Source-1e2327?style=for-the-badge&logo=githubactions&logoColor=white)](https://github.com/murkybrowser/Murky-Browser)
 [![AI Launcher](https://img.shields.io/badge/Murky--AI-Open%20Source-1e2327?style=for-the-badge&logo=githubactions&logoColor=white)](https://ai.murkybrowser.xyz)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](https://github.com/murkybrowser/Murky-Browser/blob/main/LICENSE)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](https://github.com/murkybrowser/Murky-Browser/tree/main/LICENSE)
 [![Built with Electron](https://img.shields.io/badge/Built%20with-Electron-47848F?style=for-the-badge&logo=electron&logoColor=white)](https://www.electronjs.org/)
 
 ![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white)
@@ -46,8 +46,8 @@ Or visit [murkybrowser.xyz](https://murkybrowser.xyz) for the latest info.
 
 ## 🛡️ Why You Can Trust Murky
 
-- **Open source.** Murky Browser's code is published under the [MIT License](https://github.com/murkybrowser/Murky-Browser/blob/main/LICENSE). You can read it, build it, and verify it yourself.
-- **Transparent dependencies.** Third-party work is credited in [`THIRD_PARTY_NOTICES.md`](https://github.com/murkybrowser/Murky-Browser/blob/main/THIRD_PARTY_NOTICES.md).
+- **Open source.** Murky Browser's code is published under the [MIT License](https://github.com/murkybrowser/Murky-Browser/tree/main/LICENSE). You can read it, build it, and verify it yourself.
+- **Transparent dependencies.** Third-party work is credited in [`THIRD_PARTY_NOTICES.md`](https://github.com/murkybrowser/Murky-Browser/tree/main/THIRD_PARTY_NOTICES.md).
 - **Privacy-minded importing.** The "import from another browser" feature runs only when you ask it to. It works locally on your own machine, doesn't import saved passwords, and makes no network requests.
 - **Public releases.** Every version is published as a tagged [GitHub Release](https://github.com/murkybrowser/Murky-Browser/releases), and the updater reads those same releases.
 - **Clear branding.** The Murky name and logos are not covered by the MIT license, so a modified build can't be passed off as the official Murky.

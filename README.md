@@ -11,7 +11,7 @@
 **Web projects, built openly and with care.**
 
 [![Browser](https://img.shields.io/badge/Murky--Browser-Open%20Source-1e2327?style=for-the-badge&logo=githubactions&logoColor=white)](https://github.com/murkybrowser/Murky-Browser)
-[![AI Launcher](https://img.shields.io/badge/Murky--Browser-Open%20Source-1e2327?style=for-the-badge&logo=githubactions&logoColor=white)](https://ai.murkybrowser.xyz)
+[![AI Launcher](https://img.shields.io/badge/Murky--AI-Open%20Source-1e2327?style=for-the-badge&logo=githubactions&logoColor=white)](https://ai.murkybrowser.xyz)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](https://github.com/murkybrowser/Murky-Browser/blob/main/LICENSE)
 [![Built with Electron](https://img.shields.io/badge/Built%20with-Electron-47848F?style=for-the-badge&logo=electron&logoColor=white)](https://www.electronjs.org/)
 [![Platform](https://img.shields.io/badge/Platform-Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/murkybrowser/Murky-Browser/releases)

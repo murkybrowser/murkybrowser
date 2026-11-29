@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://github.com/user-attachments/assets/412a4f6d-945d-4409-b6b1-fbcd6873d94f" alt="Murky banner" width="678" />
+<img src="https://github.com/user-attachments/assets/412a4f6d-945d-4409-b6b1-fbcd6873d94f" alt="Murky banner" width="100%" />
 
 # Welcome to Murky 👋
 
